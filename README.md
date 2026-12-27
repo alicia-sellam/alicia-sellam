@@ -2,7 +2,7 @@
 
 Étudiante en Master 1 Programme Grande École à Excelia Business School (Paris), après une licence en systèmes informatiques. Je m'intéresse à la finance d'entreprise et au risque, et j'aime aborder ces sujets avec des données et du code.
 
-Je cherche un **stage en finance à Paris, du 18 mai au 31 août 2027**.
+Je cherche un **stage en finance à Paris, du 25 mai au 31 août 2027**.
 
 #### Mes projets
 
